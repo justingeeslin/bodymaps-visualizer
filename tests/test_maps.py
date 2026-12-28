@@ -32,7 +32,7 @@ class Maps(unittest.TestCase):
 
     def test_missing(self):
         svg = render(frame(("female","hand",None)), thresholds=[1], colors=["red","blue"])
-        self.assertIn('data-region="hand" fill="white"', svg)
+        self.assertEqual(ET.fromstring(svg).find(".//*[@data-region='hand']").get("fill"), "white")
 
     def test_invalid(self):
         row = ("male","hand",1)

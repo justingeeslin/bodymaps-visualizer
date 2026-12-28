@@ -64,7 +64,7 @@ def render(df: pd.DataFrame, *, templates=None, thresholds=None, colors=BLUES,
     legend = max(165, 55 + 9*max(map(len, labels + [unit])))
     width = 396*len(panels) + legend
     height = max(419, 120+29*len(labels))
-    doc = ET.Element("svg", xmlns="http://www.w3.org/2000/svg",
+    doc = ET.Element("{http://www.w3.org/2000/svg}svg",
                      width=str(width), height=str(height), viewBox=f"0 0 {width} {height}")
     ET.SubElement(doc, "rect", width="100%", height="100%", fill="white")
 
