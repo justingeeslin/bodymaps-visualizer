@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pandas-bodymaps"
+version = "0.1.0"
+description = "Shade multi-view SVG body maps from pandas data"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pandas>=1.5"]
+
+[tool.setuptools]
+packages = ["bodymaps"]
+
+[tool.setuptools.package-data]
+bodymaps = ["templates/*.svg"]
