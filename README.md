@@ -1,5 +1,7 @@
 # pandas-bodymaps
 
+See the [interactive notebook](examples/bodymaps.ipynb) for a worked example with inline output.
+
 Draw four views per gender with one shared scale. The original SVG drawings
 are schematic. The example uses invented measurements for illustration.
 
