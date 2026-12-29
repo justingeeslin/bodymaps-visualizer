@@ -17,7 +17,7 @@ def legs(x, back, female):
     <path fill="none" d="M12 179Q22 186 32 179"/>'''
     if back:
         half += '''<path fill="none" d="M0 62V89Q19 103 40 91"/>
-        <ellipse data-region="S2" cx="22" cy="207" rx="10" ry="15"/>'''
+        <ellipse data-region="S2" cx="22" cy="119" rx="10" ry="15"/>'''
     else:
         half += '''<path data-region="L1" d="M3 82 Q18 66 40 61 L42 72 Q20 77 6 94Z"/>
         <ellipse data-region="L2" cx="24" cy="108" rx="13" ry="16"/>
@@ -46,7 +46,7 @@ for gender in ("male", "female"):
     parts.extend([label(329, 22, "Dorsal"), foot(32, False),
                   label(329, 184, "Plantar"), foot(194, True)])
     for code, x, y, end in [('L1',127,72,92), ('L2',127,108,98),
-                             ('L3',127,156,80), ('S2',262,207,230),
+                             ('L3',127,156,80), ('S2',262,119,230),
                              ('L4',274,70,307), ('L5',379,76,352),
                              ('S1',268,237,297)]:
         start = x + (10 if end > x else -10)

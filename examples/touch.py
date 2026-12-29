@@ -8,5 +8,15 @@ df = pd.DataFrame({
     "female": [.49, .24, .75, .26, .17, .61, .94],
 }).melt("region", var_name="gender")
 
-render(df, thresholds=[.15, .2, .28, .6, 1.2], unit="Inches",
-       title="BODY MAP   —   SENSITIVITY TO PASSIVE TOUCH", output="touch.svg")
+# Synthetic thresholds in inches for the additional sampling sites.
+sites = pd.DataFrame({
+    "region": ["L1", "L2", "L3", "L4", "L5", "S1", "S2"],
+    "male": [.34, .68, .52, .23, .37, .18, .82],
+    "female": [.25, .56, .63, .19, .29, .14, .58],
+}).melt("region", var_name="gender")
+
+scale = dict(thresholds=[.15, .2, .28, .6, 1.2], unit="Inches")
+render(df, **scale, title="BODY MAP   —   SENSITIVITY TO PASSIVE TOUCH",
+       output="touch.svg")
+render(sites, **scale, title="LOWER LIMB   —   SENSITIVITY TO PASSIVE TOUCH",
+       output="touch_sites.svg")

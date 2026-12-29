@@ -8,7 +8,7 @@ are schematic. The example uses invented measurements for illustration.
 ![Example](examples/touch.png)
 
 Install from the project directory with `python -m pip install .` (Python 3.10+).
-Run `python examples/touch.py` to create touch.svg.
+Run `python examples/touch.py` to create the original `touch.svg` and a [lower limb detail](examples/touch_sites.svg) (`touch_sites.svg`) using the same illustrative scale in inches.
 
 ```python
 import pandas as pd
@@ -75,10 +75,10 @@ See [the runnable example](examples/sites.py) for synthetic scores.
 | L4 | Dorsal interspace between metatarsals 1 and 2 |
 | L5 | Dorsal interspaces spanning metatarsals 3 through 5 |
 | S1 | Plantar surface over the fifth metatarsal |
-| S2 | Proximal mid-posterior leg, interpreted here as upper central calf |
+| S2 | Posterior thigh, centered on the upper half |
 
 These marks approximate sampling locations. Their outlines do not define
-dermatome boundaries. Confirm S2 with the experimenter before interpreting
+dermatome boundaries. S2 is assumed to be on the posterior thigh for these
 measurements. Each value represents a site without laterality. The diagrams
 repeat leg sites on both sides and show a representative right foot from
 above and below. Render whole-body regions in a separate call.
