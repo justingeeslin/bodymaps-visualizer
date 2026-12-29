@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 396 330" fill="white" stroke="#8391a7" stroke-width=".8" stroke-linejoin="round">
+<style>text.territory-label {fill:#253453;stroke:none;font:12px sans-serif;text-anchor:middle}</style>
+<g transform="translate(96 0)">
+<g transform="scale(-1 1)">
+<path data-region="L1" d="M0 35H36Q36 48 48 60Q25 69 0 94Z"><title>L1</title></path>
+<path data-region="L2" d="M0 94Q25 69 48 60Q57 95 39 135Q23 117 4 105L2 97Z"><title>L2</title></path>
+<path data-region="L3" d="M4 105Q23 117 39 135Q35 160 36 176Q21 185 10 187Q9 148 4 105Z"><title>L3</title></path>
+<path data-region="L4" d="M10 187Q16 186 23 182C18 220 27 248 20 272L15 289Q9 285 13 273C17 243 3 218 10 187Z"><title>L4</title></path>
+<path data-region="L5" d="M23 182Q30 180 36 176Q44 201 35 228Q28 256 31 273L39 298Q41 308 16 309Q9 308 15 289L20 272C27 248 18 220 23 182Z"><title>L5</title></path>
+<path data-region="S1" d="M35 228Q35 252 36 273L45 296Q46 303 39 303L39 298L31 273Q28 256 35 228Z"><title>S1</title></path>
+</g>
+<g transform="scale(1 1)">
+<path data-region="L1" d="M0 35H36Q36 48 48 60Q25 69 0 94Z"><title>L1</title></path>
+<path data-region="L2" d="M0 94Q25 69 48 60Q57 95 39 135Q23 117 4 105L2 97Z"><title>L2</title></path>
+<path data-region="L3" d="M4 105Q23 117 39 135Q35 160 36 176Q21 185 10 187Q9 148 4 105Z"><title>L3</title></path>
+<path data-region="L4" d="M10 187Q16 186 23 182C18 220 27 248 20 272L15 289Q9 285 13 273C17 243 3 218 10 187Z"><title>L4</title></path>
+<path data-region="L5" d="M23 182Q30 180 36 176Q44 201 35 228Q28 256 31 273L39 298Q41 308 16 309Q9 308 15 289L20 272C27 248 18 220 23 182Z"><title>L5</title></path>
+<path data-region="S1" d="M35 228Q35 252 36 273L45 296Q46 303 39 303L39 298L31 273Q28 256 35 228Z"><title>S1</title></path>
+</g>
+<text class="territory-label" y="20">Anterior</text>
+<path fill="none" stroke="#66758b" d="M19 60L62 60"/>
+<circle cx="19" cy="60" r="2" fill="#334560" stroke="white"/>
+<text class="territory-label" x="79" y="64">L1</text>
+<path fill="none" stroke="#66758b" d="M27 97L62 97"/>
+<circle cx="27" cy="97" r="2" fill="#334560" stroke="white"/>
+<text class="territory-label" x="79" y="101">L2</text>
+<path fill="none" stroke="#66758b" d="M24 148L62 148"/>
+<circle cx="24" cy="148" r="2" fill="#334560" stroke="white"/>
+<text class="territory-label" x="79" y="152">L3</text>
+<path fill="none" stroke="#66758b" d="M15 213L62 213"/>
+<circle cx="15" cy="213" r="2" fill="#334560" stroke="white"/>
+<text class="territory-label" x="79" y="217">L4</text>
+<path fill="none" stroke="#66758b" d="M27 240L62 240"/>
+<circle cx="27" cy="240" r="2" fill="#334560" stroke="white"/>
+<text class="territory-label" x="79" y="244">L5</text>
+<path fill="none" stroke="#66758b" d="M38 287L62 287"/>
+<circle cx="38" cy="287" r="2" fill="#334560" stroke="white"/>
+<text class="territory-label" x="79" y="291">S1</text>
+</g>
+<g transform="translate(294 0)">
+<g transform="scale(-1 1)">
+<path data-region="L1" d="M0 35H36Q36 48 48 60Q24 48 0 48Z"><title>L1</title></path>
+<path data-region="L2" d="M0 48Q24 48 48 60Q56 92 39 143C26 132 65 58 0 58Z"><title>L2</title></path>
+<path data-region="S1" d="M0 58C65 58 26 132 39 143L36 176Q20 219 26 278L32 293Q36 305 19 305L18 285Q20 211 10 187L8 149Q16 130 10 110C43 110 46 68 0 68Z"><title>S1</title></path>
+<path data-region="S2" d="M0 68C46 68 43 110 10 110L4 105L4 103C28 102 26 77 0 77Z"><title>S2</title></path>
+<path data-region="S3" d="M0 77C26 77 28 102 4 103L2 97L0 95Q15 89 0 84Z"><title>S3</title></path>
+<path data-region="S4/5" d="M0 84Q15 89 0 95Z"><title>S4/5</title></path>
+<path data-region="L3" d="M4 105L10 110Q16 130 8 149Z"><title>L3</title></path>
+<path data-region="L4" d="M10 187Q20 211 18 285L19 305Q8 305 13 282C17 249 3 218 10 187Z"><title>L4</title></path>
+<path data-region="L5" d="M36 176Q44 201 35 228Q30 255 35 278L32 293L26 278Q20 219 36 176Z"><title>L5</title></path>
+</g>
+<g transform="scale(1 1)">
+<path data-region="L1" d="M0 35H36Q36 48 48 60Q24 48 0 48Z"><title>L1</title></path>
+<path data-region="L2" d="M0 48Q24 48 48 60Q56 92 39 143C26 132 65 58 0 58Z"><title>L2</title></path>
+<path data-region="S1" d="M0 58C65 58 26 132 39 143L36 176Q20 219 26 278L32 293Q36 305 19 305L18 285Q20 211 10 187L8 149Q16 130 10 110C43 110 46 68 0 68Z"><title>S1</title></path>
+<path data-region="S2" d="M0 68C46 68 43 110 10 110L4 105L4 103C28 102 26 77 0 77Z"><title>S2</title></path>
+<path data-region="S3" d="M0 77C26 77 28 102 4 103L2 97L0 95Q15 89 0 84Z"><title>S3</title></path>
+<path data-region="S4/5" d="M0 84Q15 89 0 95Z"><title>S4/5</title></path>
+<path data-region="L3" d="M4 105L10 110Q16 130 8 149Z"><title>L3</title></path>
+<path data-region="L4" d="M10 187Q20 211 18 285L19 305Q8 305 13 282C17 249 3 218 10 187Z"><title>L4</title></path>
+<path data-region="L5" d="M36 176Q44 201 35 228Q30 255 35 278L32 293L26 278Q20 219 36 176Z"><title>L5</title></path>
+</g>
+<text class="territory-label" y="20">Posterior</text>
+<path fill="none" stroke="#66758b" d="M-4 89L-62 77"/>
+<circle cx="-4" cy="89" r="2" fill="#334560" stroke="white"/>
+<text class="territory-label" x="-79" y="81">S4/5</text>
+<path fill="none" stroke="#66758b" d="M-12 98L-62 111"/>
+<circle cx="-12" cy="98" r="2" fill="#334560" stroke="white"/>
+<text class="territory-label" x="-79" y="115">S3</text>
+<path fill="none" stroke="#66758b" d="M22 102L62 102"/>
+<circle cx="22" cy="102" r="2" fill="#334560" stroke="white"/>
+<text class="territory-label" x="79" y="106">S2</text>
+<path fill="none" stroke="#66758b" d="M24 157L62 157"/>
+<circle cx="24" cy="157" r="2" fill="#334560" stroke="white"/>
+<text class="territory-label" x="79" y="161">S1</text>
+<path fill="none" stroke="#66758b" d="M44 76L62 76"/>
+<circle cx="44" cy="76" r="2" fill="#334560" stroke="white"/>
+<text class="territory-label" x="79" y="80">L2</text>
+<path fill="none" stroke="#66758b" d="M30 216L62 216"/>
+<circle cx="30" cy="216" r="2" fill="#334560" stroke="white"/>
+<text class="territory-label" x="79" y="220">L5</text>
+</g>
+</svg>

@@ -8,5 +8,6 @@ df = pd.DataFrame({
     "female": [3, 2, 4, 1, 3, 5, 4],
 }).melt("region", var_name="gender")
 
+df["region"] = "site:" + df["region"]
 render(df, thresholds=[2, 3, 4, 5, 6], unit="Example score",
        title="Lower limb sampling sites", output="sites.svg")

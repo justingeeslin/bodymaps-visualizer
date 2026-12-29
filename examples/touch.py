@@ -18,5 +18,9 @@ sites = pd.DataFrame({
 scale = dict(thresholds=[.15, .2, .28, .6, 1.2], unit="Inches")
 render(df, **scale, title="BODY MAP   —   SENSITIVITY TO PASSIVE TOUCH",
        output="touch.svg")
-render(sites, **scale, title="LOWER LIMB   —   SENSITIVITY TO PASSIVE TOUCH",
+render(sites.assign(region="site:" + sites.region), **scale, title="LOWER LIMB   —   SENSITIVITY TO PASSIVE TOUCH",
        output="touch_sites.svg")
+
+# Illustrate territory shading with the same synthetic scores.
+render(sites, **scale, title="LOWER LIMB   —   DERMATOMES",
+       output="touch_dermatomes.svg")

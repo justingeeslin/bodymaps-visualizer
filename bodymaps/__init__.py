@@ -8,8 +8,10 @@ import pandas as pd
 
 ET.register_namespace("", "http://www.w3.org/2000/svg")
 TEMPLATES = {key: Path(__file__).parent / "templates" / f"{key}.svg"
-             for key in ("male", "female", "male_sites", "female_sites")}
+             for key in ("male", "female", "male_sites", "female_sites",
+                         "male_dermatomes", "female_dermatomes")}
 SITES = ("L1", "L2", "L3", "L4", "L5", "S1", "S2")
+DERMATOMES = (*SITES, "S3", "S4/5")
 BLUES = ("#020331", "#090799", "#1014fa", "#696aff", "#c9cbff", "#f4f4ff")
 
 
@@ -37,9 +39,29 @@ def render(df: pd.DataFrame, *, templates=None, thresholds=None, colors=BLUES,
         raise ValueError("Provide nonempty gender, region and value columns")
     if df[["gender", "region"]].isna().any().any():
         raise ValueError("Missing gender or region")
-    if df.duplicated(["gender", "region"]).any():
-        raise ValueError("Aggregate duplicate gender/region pairs before rendering")
     data = df.copy()
+    mapping = templates
+    if mapping is None:
+        names = data.region.astype(str).str.strip().str.lower()
+        codes = names.str.upper()
+        if codes.isin(DERMATOMES).any():
+            suffix = "_dermatomes"
+            data["region"] = codes
+            valid = codes.isin(DERMATOMES)
+        elif names.str.startswith("site:").any():
+            suffix = "_sites"
+            data["region"] = names.str.removeprefix("site:").str.upper()
+            valid = names.str.startswith("site:") & data.region.isin(SITES)
+        else:
+            suffix = ""
+            data["region"] = names
+            valid = names.notna()
+        if not valid.all():
+            raise ValueError("Render body regions, dermatomes and site: codes separately. "
+                             f"Unexpected regions: {names[~valid].tolist()}")
+        mapping = {key: key + suffix for key in ("male", "female")}
+    if data.duplicated(["gender", "region"]).any():
+        raise ValueError("Aggregate duplicate gender/region pairs before rendering")
     data["value"] = pd.to_numeric(data["value"], errors="raise")
     values = data.value.dropna()
     if not all(map(isfinite, values)):
@@ -85,13 +107,6 @@ def render(df: pd.DataFrame, *, templates=None, thresholds=None, colors=BLUES,
         label(x+39, y+20, name, anchor="start")
         y += 29
 
-    mapping = templates
-    if mapping is None:
-        use_sites = data.region.isin(SITES).any()
-        if use_sites and not data.region.isin(SITES).all():
-            raise ValueError("Render experiment sites and whole-body regions separately")
-        suffix = "_sites" if use_sites else ""
-        mapping = {key: key + suffix for key in ("male", "female")}
     for i, (gender, rows) in enumerate(panels):
         if gender not in mapping:
             raise ValueError(f"Provide a template for {gender!r}")

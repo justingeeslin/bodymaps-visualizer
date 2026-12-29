@@ -8,7 +8,8 @@ are schematic. The example uses invented measurements for illustration.
 ![Example](examples/touch.png)
 
 Install from the project directory with `python -m pip install .` (Python 3.10+).
-Run `python examples/touch.py` to create the original `touch.svg` and a [lower limb detail](examples/touch_sites.svg) (`touch_sites.svg`) using the same illustrative scale in inches.
+Run `python examples/touch.py` to produce `touch.svg`, `touch_sites.svg` and
+`touch_dermatomes.svg` on the same scale in inches.
 
 ```python
 import pandas as pd
@@ -59,12 +60,43 @@ across templates. A single outline needs subdivision before individual
 regions can be colored. Run `python draw.py` to regenerate bundled templates
 and `python -m unittest discover -s tests` to test.
 
+## Automatic selection from the region column
+
+Use one family of regions per call. Built-in names are case-insensitive.
+Custom template mappings take precedence and preserve exact SVG names.
+
+| Example region | Drawing |
+|---|---|
+| `face` | Whole body |
+| `s2` | Continuous lower limb territories |
+| `site:s2` | Experimental sampling locations |
+
+![Lower limb dermatome example](examples/touch_dermatomes.svg)
+
+```python
+scores = pd.DataFrame({
+    "gender": ["female", "male"],
+    "region": ["s2", "S2"],
+    "value": [0.58, 0.82],
+})
+render(scores, output="territories.svg")
+render(scores.assign(region="site:" + scores.region), output="locations.svg")
+```
+
+Bare codes now select dermatomes. To migrate existing sampling data, prefix
+each code with `site:` as above. Supported territories are L1–L5, S1–S3 and
+S4/5. Missing territories stay white. List them with `regions("male_dermatomes")`.
+The [reference chart](https://dermatomes-chart.com/wp-content/uploads/2023/01/dermatomes-and-myotomes-sensation-anatomy-geeky-medics-130.jpg)
+informs the schematic boundaries in `draw_dermatomes.py`. The chart places S2
+higher than the posterior thigh sampling location. Boundaries vary between
+charts. A single measurement does not establish sensitivity across a territory.
+
 ## Lower limb experiment
 
 ![Illustrative sampling sites](examples/sites.svg)
 
 Use the same `gender`, `region`, and `value` columns as above. Any subset
-of these case-sensitive codes automatically selects the lower limb drawings.
+of these codes with the `site:` prefix selects the sampling drawings.
 See [the runnable example](examples/sites.py) for synthetic scores.
 
 | Code | Experiment site |

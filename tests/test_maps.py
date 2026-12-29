@@ -48,7 +48,7 @@ class SamplingSites(unittest.TestCase):
         codes = ["L1", "L2", "L3", "L4", "L5", "S1", "S2"]
         colors = ["red", "orange", "yellow", "green", "blue", "indigo", "violet"]
         genders = ("male", "female")
-        data = frame(*[(g, code, (i + j) % 7) for j, g in enumerate(genders)
+        data = frame(*[(g, "site:" + code, (i + j) % 7) for j, g in enumerate(genders)
                        for i, code in enumerate(codes)])
         doc = ET.fromstring(render(data, thresholds=range(1, 7), colors=colors))
         panels = doc.findall("{*}svg")
@@ -61,9 +61,33 @@ class SamplingSites(unittest.TestCase):
                 self.assertEqual({s.get("fill") for s in shapes}, {colors[(i+j) % 7]})
 
     def test_partial_and_mixed(self):
-        doc = ET.fromstring(render(frame(("female", "S2", 1))))
+        doc = ET.fromstring(render(frame(("female", "site:s2", 1))))
         panel = doc.find("{*}svg")
         self.assertEqual(panel.get("fill"), "white")
         self.assertIsNone(panel.find(".//*[@data-region='L2']").get("fill"))
         with self.assertRaisesRegex(ValueError, "separately"):
             render(frame(("male", "L1", 1), ("male", "thigh", 3)))
+
+
+class AutomaticTemplates(unittest.TestCase):
+    def test_territories(self):
+        codes = ["L1", "L2", "L3", "L4", "L5", "S1", "S2", "S3", "S4/5"]
+        for gender in ("male", "female"):
+            self.assertEqual(regions(gender + "_dermatomes"), codes)
+            for code in codes:
+                data = frame((gender, code.lower(), 1))
+                svg = render(data)
+                self.assertEqual(svg, render(frame((gender, code, 1))))
+                root = ET.fromstring(svg)
+                paths = root.findall(".//*[@data-region]")
+                self.assertGreaterEqual(sum(p.get("data-region") == code for p in paths), 2)
+                for p in paths:
+                    self.assertEqual(p.get("fill") is not None, p.get("data-region") == code)
+                self.assertEqual(data.region.iloc[0], code.lower())
+
+    def test_names(self):
+        self.assertIn('data-region="face"', render(frame(("male", "FACE", 1))))
+        with self.assertRaisesRegex(ValueError, "duplicate"):
+            render(frame(("female", "S2", 1), ("female", "s2", 2)))
+        with self.assertRaisesRegex(ValueError, "separately"):
+            render(frame(("female", "S2", 1), ("female", "site:S2", 2)))
