@@ -3,13 +3,31 @@
 See the [interactive notebook](examples/bodymaps.ipynb) for a worked example with inline output.
 
 Draw four views per gender with one shared scale. The original SVG drawings
-are schematic. The example uses invented measurements for illustration.
+are schematic. The notebook uses synthetic data. The combined figure below
+uses two published sources.
 
 ![Example](examples/touch.png)
 
 Install from the project directory with `python -m pip install .` (Python 3.10+).
 Run `python examples/touch.py` to produce `touch.svg`, `touch_sites.svg` and
 `touch_dermatomes.svg` on the same scale in inches.
+
+- [Kumar et al. (2023), Table 3, p. 217](https://doi.org/10.4103/amhs.amhs_65_23)
+  gives right and left medians by gender in cm. The script averages those two
+  medians equally, then divides by 2.54 for shading. These are derived summaries,
+  not participant-level means. The paper's mean ± SD column pools genders.
+- [Clint Zeagler’s passive touch graphic](https://www.clintzeagler.com/wp-content/uploads/2017/08/passive-forpapers-1024x408.jpg)
+  provides bands only. The script assigns representative bands by view to
+  coarse head, arm and profile foot shapes. Small gradients and individual
+  digit differences are omitted. Ambiguous white areas are left unassigned.
+  The palest band is tinted for visibility and open above 1.2 inches
+  (the original graphic ends at 1.8 inches).
+
+Kumar's values take precedence on the front and back lower limbs. The profile
+legs remain blank except for Zeagler's foot bands. The shared scale compares
+distances visually without pooling studies or assuming identical protocols.
+Territory shading extrapolates each sampling location. See `touch_sites.svg`
+for the approximate locations alone.
 
 ```python
 import pandas as pd

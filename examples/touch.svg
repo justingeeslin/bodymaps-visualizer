@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="957" height="419" viewBox="0 0 957 419"><rect width="100%" height="100%" fill="white" /><text x="478.5" y="31" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle">BODY MAP   —   SENSITIVITY TO PASSIVE TOUCH</text><text x="408" y="118.0" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start">Inches</text><rect x="408" y="130.0" width="29" height="29" fill="#020331" stroke="#aaa" stroke-width=".5" /><text x="447" y="150.0" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start">Below 0.15</text><rect x="408" y="159.0" width="29" height="29" fill="#090799" stroke="#aaa" stroke-width=".5" /><text x="447" y="179.0" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start">[0.15, 0.2)</text><rect x="408" y="188.0" width="29" height="29" fill="#1014fa" stroke="#aaa" stroke-width=".5" /><text x="447" y="208.0" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start">[0.2, 0.28)</text><rect x="408" y="217.0" width="29" height="29" fill="#696aff" stroke="#aaa" stroke-width=".5" /><text x="447" y="237.0" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start">[0.28, 0.6)</text><rect x="408" y="246.0" width="29" height="29" fill="#c9cbff" stroke="#aaa" stroke-width=".5" /><text x="447" y="266.0" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start">[0.6, 1.2)</text><rect x="408" y="275.0" width="29" height="29" fill="#f4f4ff" stroke="#aaa" stroke-width=".5" /><text x="447" y="295.0" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start">≥ 1.2</text><rect x="408" y="304.0" width="29" height="29" fill="white" stroke="#aaa" stroke-width=".5" /><text x="447" y="324.0" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start">No data</text><text x="198" y="60" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="16" text-anchor="middle">male</text><svg viewBox="0 0 396 330" fill="white" stroke="#969aa3" stroke-width=".55" stroke-linejoin="round" x="0" y="72" width="396" height="330">
+<svg xmlns="http://www.w3.org/2000/svg" width="957" height="590" viewBox="0 0 957 590"><rect width="100%" height="590" fill="white" /><text x="478.5" y="31" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="22" text-anchor="middle">Passive touch and lower limb two-point discrimination</text><text x="408" y="118.0" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start">Inches</text><rect x="408" y="130.0" width="29" height="29" fill="#020331" stroke="#aaa" stroke-width=".5" /><text x="447" y="150.0" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start">Below 0.15</text><rect x="408" y="159.0" width="29" height="29" fill="#090799" stroke="#aaa" stroke-width=".5" /><text x="447" y="179.0" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start">[0.15, 0.2)</text><rect x="408" y="188.0" width="29" height="29" fill="#1014fa" stroke="#aaa" stroke-width=".5" /><text x="447" y="208.0" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start">[0.2, 0.28)</text><rect x="408" y="217.0" width="29" height="29" fill="#696aff" stroke="#aaa" stroke-width=".5" /><text x="447" y="237.0" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start">[0.28, 0.6)</text><rect x="408" y="246.0" width="29" height="29" fill="#c9cbff" stroke="#aaa" stroke-width=".5" /><text x="447" y="266.0" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start">[0.6, 1.2)</text><rect x="408" y="275.0" width="29" height="29" fill="#e7e8ff" stroke="#aaa" stroke-width=".5" /><text x="447" y="295.0" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start">≥ 1.2</text><rect x="408" y="304.0" width="29" height="29" fill="white" stroke="#aaa" stroke-width=".5" /><text x="447" y="324.0" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="14" text-anchor="start">No data</text><text x="198" y="60" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="16" text-anchor="middle">male</text><svg viewBox="0 0 396 330" fill="white" stroke="#8391a7" stroke-width=".8" stroke-linejoin="round" x="0" y="72" width="396" height="330">
 <g transform="translate(30 0) scale(1 1)"><path data-region="neck" d="M-11 31L6 37 5 50H-17Z" />
 <path data-region="head" d="M-11 38C-11 28 -25 15 -11 7Q6 -2 15 13L16 23 20 28H16L13 40H6Z" />
 <path data-region="face" d="M15 13L16 23 20 28H16L13 40H8Q-1 14 15 13Z" fill="#696aff" />
-<path data-region="lips" d="M12 32H16L15 35H12Z" fill="#090799" />
+<path data-region="lips" d="M12 32H16L15 35H12Z" fill="#1014fa" />
 <path data-region="upper_back" d="M-17 50H0V94H-20Q-26 67 -17 50Z" />
 <path data-region="chest" d="M0 50H5L16 72Q20 78 15 94H0Z" />
 <path data-region="abdomen" d="M0 94H15Q14 106 17 132H0Z" />
@@ -21,15 +21,25 @@
 <path data-region="hand" d="M-6 160H4L10 178H-3Z" fill="#1014fa" />
 <path data-region="fingers" d="M-3 178H10L10 188Q8 190 6 184L6 197Q3 202 0 192Z" fill="#020331" />
 </g>
-<g transform="translate(128 0) scale(1 1)"><path data-region="neck" d="M0 35H9L10 45 16 49H0" />
+<g transform="translate(128 0) scale(1 1)"><g transform="translate(0 132) scale(0.7073170731707317 .705) translate(0 -35)"><g transform="scale(-1 1)">
+<path data-region="L1" d="M0 35H41Q41 48 42 60Q25 69 0 94Z" fill="#e7e8ff"><title>L1</title></path>
+<path data-region="L2" d="M0 94Q25 69 42 60Q51 95 39 135Q23 117 4 105L2 97Z" fill="#e7e8ff"><title>L2</title></path>
+<path data-region="L3" d="M4 105Q23 117 39 135Q35 160 36 176Q21 185 10 187Q9 148 4 105Z" fill="#c9cbff"><title>L3</title></path>
+<path data-region="L4" d="M10 187Q16 186 23 182C18 220 27 248 20 272L15 289Q9 285 13 273C17 243 3 218 10 187Z" fill="#c9cbff"><title>L4</title></path>
+<path data-region="L5" d="M23 182Q30 180 36 176Q44 201 35 228Q28 256 31 273L39 298Q41 308 16 309Q9 308 15 289L20 272C27 248 18 220 23 182Z" fill="#c9cbff"><title>L5</title></path>
+<path data-region="S1" d="M35 228Q35 252 36 273L45 296Q46 303 39 303L39 298L31 273Q28 256 35 228Z" fill="#c9cbff"><title>S1</title></path>
+</g>
+<g transform="scale(1 1)">
+<path data-region="L1" d="M0 35H41Q41 48 42 60Q25 69 0 94Z" fill="#e7e8ff"><title>L1</title></path>
+<path data-region="L2" d="M0 94Q25 69 42 60Q51 95 39 135Q23 117 4 105L2 97Z" fill="#e7e8ff"><title>L2</title></path>
+<path data-region="L3" d="M4 105Q23 117 39 135Q35 160 36 176Q21 185 10 187Q9 148 4 105Z" fill="#c9cbff"><title>L3</title></path>
+<path data-region="L4" d="M10 187Q16 186 23 182C18 220 27 248 20 272L15 289Q9 285 13 273C17 243 3 218 10 187Z" fill="#c9cbff"><title>L4</title></path>
+<path data-region="L5" d="M23 182Q30 180 36 176Q44 201 35 228Q28 256 31 273L39 298Q41 308 16 309Q9 308 15 289L20 272C27 248 18 220 23 182Z" fill="#c9cbff"><title>L5</title></path>
+<path data-region="S1" d="M35 228Q35 252 36 273L45 296Q46 303 39 303L39 298L31 273Q28 256 35 228Z" fill="#c9cbff"><title>S1</title></path>
+</g>
+</g><path data-region="neck" d="M0 35H9L10 45 16 49H0" />
 <path data-region="chest" d="M0 49H16Q43 51 38 66L29 94H0" />
 <path data-region="abdomen" d="M0 94H29Q23 114 29 132H0" />
-<path data-region="pelvis" d="M0 132H29Q31 148 29 166H2L0 164" />
-<path data-region="thigh" d="M2 166H29C29 187 23 204 24 221H5Q2 202 2 166Z" />
-<path data-region="knee" d="M5 221H24L23 239H5Q3 230 5 221Z" />
-<path data-region="shin" d="M5 239H23C29 256 20 279 19 302H8C10 277 0 257 5 239Z" />
-<path data-region="foot" d="M8 302H19Q18 311 22 318H6Q9 312 8 302Z" />
-<path data-region="toes" d="M6 318H22Q25 325 20 325H8Q4 325 6 318Z" fill="#696aff" />
 <g transform="translate(27 0) rotate(-7)"><path data-region="upper_arm" d="M-7 67Q-6 51 7 60Q13 65 11 81L9 113H-6Z" />
 <path data-region="forearm" d="M-6 113H9Q13 124 9 138L5 160H-6Q-10 125 -6 113Z" fill="#696aff" />
 <path data-region="hand" d="M-6 160H5Q6 165 15 173Q17 179 8 174L7 179H-7Z" fill="#1014fa" />
@@ -37,24 +47,18 @@
 </g><g transform="scale(-1 1)"><path data-region="neck" d="M0 35H9L10 45 16 49H0" />
 <path data-region="chest" d="M0 49H16Q43 51 38 66L29 94H0" />
 <path data-region="abdomen" d="M0 94H29Q23 114 29 132H0" />
-<path data-region="pelvis" d="M0 132H29Q31 148 29 166H2L0 164" />
-<path data-region="thigh" d="M2 166H29C29 187 23 204 24 221H5Q2 202 2 166Z" />
-<path data-region="knee" d="M5 221H24L23 239H5Q3 230 5 221Z" />
-<path data-region="shin" d="M5 239H23C29 256 20 279 19 302H8C10 277 0 257 5 239Z" />
-<path data-region="foot" d="M8 302H19Q18 311 22 318H6Q9 312 8 302Z" />
-<path data-region="toes" d="M6 318H22Q25 325 20 325H8Q4 325 6 318Z" fill="#696aff" />
 <g transform="translate(27 0) rotate(-7)"><path data-region="upper_arm" d="M-7 67Q-6 51 7 60Q13 65 11 81L9 113H-6Z" />
 <path data-region="forearm" d="M-6 113H9Q13 124 9 138L5 160H-6Q-10 125 -6 113Z" fill="#696aff" />
 <path data-region="hand" d="M-6 160H5Q6 165 15 173Q17 179 8 174L7 179H-7Z" fill="#1014fa" />
 <path data-region="fingers" d="M-7 179H7L7 189Q5 193 4 189L3 182V195Q1 198 0 195L-1 183 -2 197Q-5 200 -5 196L-5 183 -7 193Q-10 195 -9 190Z" fill="#020331" />
-</g></g><path data-region="head" d="M-14 22C-20 -3 20 -3 14 22Q19 20 13 30Q8 43 0 42Q-8 43 -13 30Q-19 20 -14 22Z" />
+</g></g><path data-region="head" d="M-14 22C-20 -3 20 -3 14 22Q19 20 13 30Q8 43 0 42Q-8 43 -13 30Q-19 20 -14 22Z" fill="#c9cbff" />
 <path data-region="face" d="M-11 17Q0 11 11 17Q12 38 0 40Q-12 38 -11 17Z" fill="#696aff" />
-<path data-region="lips" d="M-5 32Q0 29 5 32Q0 37 -5 32Z" fill="#090799" />
+<path data-region="lips" d="M-5 32Q0 29 5 32Q0 37 -5 32Z" fill="#1014fa" />
 </g>
 <g transform="translate(225 0) scale(-1 1)"><path data-region="neck" d="M-11 31L6 37 5 50H-17Z" />
 <path data-region="head" d="M-11 38C-11 28 -25 15 -11 7Q6 -2 15 13L16 23 20 28H16L13 40H6Z" />
 <path data-region="face" d="M15 13L16 23 20 28H16L13 40H8Q-1 14 15 13Z" fill="#696aff" />
-<path data-region="lips" d="M12 32H16L15 35H12Z" fill="#090799" />
+<path data-region="lips" d="M12 32H16L15 35H12Z" fill="#1014fa" />
 <path data-region="upper_back" d="M-17 50H0V94H-20Q-26 67 -17 50Z" />
 <path data-region="chest" d="M0 50H5L16 72Q20 78 15 94H0Z" />
 <path data-region="abdomen" d="M0 94H15Q14 106 17 132H0Z" />
@@ -73,35 +77,45 @@
 <path data-region="hand" d="M-6 160H4L10 178H-3Z" fill="#1014fa" />
 <path data-region="fingers" d="M-3 178H10L10 188Q8 190 6 184L6 197Q3 202 0 192Z" fill="#020331" />
 </g>
-<g transform="translate(327 0) scale(1 1)"><path data-region="neck" d="M0 35H9L10 45 16 49H0" />
+<g transform="translate(327 0) scale(1 1)"><g transform="translate(0 132) scale(0.7073170731707317 .705) translate(0 -35)"><g transform="scale(-1 1)">
+<path data-region="L1" d="M0 35H41Q41 48 42 60Q24 48 0 48Z" fill="#e7e8ff"><title>L1</title></path>
+<path data-region="L2" d="M0 48Q24 48 42 60Q50 92 39 143C26 132 65 58 0 58Z" fill="#e7e8ff"><title>L2</title></path>
+<path data-region="S1" d="M0 58C65 58 26 132 39 143L36 176Q20 219 26 278L32 293Q36 305 19 305L18 285Q20 211 10 187L8 149Q16 130 10 110C43 110 46 68 0 68Z" fill="#c9cbff"><title>S1</title></path>
+<path data-region="S2" d="M0 68C46 68 43 110 10 110L4 105L4 103C28 102 26 77 0 77Z" fill="#e7e8ff"><title>S2</title></path>
+<path data-region="S3" d="M0 77C26 77 28 102 4 103L2 97L0 95Q15 89 0 84Z"><title>S3</title></path>
+<path data-region="S4/5" d="M0 84Q15 89 0 95Z"><title>S4/5</title></path>
+<path data-region="L3" d="M4 105L10 110Q16 130 8 149Z" fill="#c9cbff"><title>L3</title></path>
+<path data-region="L4" d="M10 187Q20 211 18 285L19 305Q8 305 13 282C17 249 3 218 10 187Z" fill="#c9cbff"><title>L4</title></path>
+<path data-region="L5" d="M36 176Q44 201 35 228Q30 255 35 278L32 293L26 278Q20 219 36 176Z" fill="#c9cbff"><title>L5</title></path>
+</g>
+<g transform="scale(1 1)">
+<path data-region="L1" d="M0 35H41Q41 48 42 60Q24 48 0 48Z" fill="#e7e8ff"><title>L1</title></path>
+<path data-region="L2" d="M0 48Q24 48 42 60Q50 92 39 143C26 132 65 58 0 58Z" fill="#e7e8ff"><title>L2</title></path>
+<path data-region="S1" d="M0 58C65 58 26 132 39 143L36 176Q20 219 26 278L32 293Q36 305 19 305L18 285Q20 211 10 187L8 149Q16 130 10 110C43 110 46 68 0 68Z" fill="#c9cbff"><title>S1</title></path>
+<path data-region="S2" d="M0 68C46 68 43 110 10 110L4 105L4 103C28 102 26 77 0 77Z" fill="#e7e8ff"><title>S2</title></path>
+<path data-region="S3" d="M0 77C26 77 28 102 4 103L2 97L0 95Q15 89 0 84Z"><title>S3</title></path>
+<path data-region="S4/5" d="M0 84Q15 89 0 95Z"><title>S4/5</title></path>
+<path data-region="L3" d="M4 105L10 110Q16 130 8 149Z" fill="#c9cbff"><title>L3</title></path>
+<path data-region="L4" d="M10 187Q20 211 18 285L19 305Q8 305 13 282C17 249 3 218 10 187Z" fill="#c9cbff"><title>L4</title></path>
+<path data-region="L5" d="M36 176Q44 201 35 228Q30 255 35 278L32 293L26 278Q20 219 36 176Z" fill="#c9cbff"><title>L5</title></path>
+</g>
+</g><path data-region="neck" d="M0 35H9L10 45 16 49H0" />
 <path data-region="upper_back" d="M0 49H16Q43 51 38 66L29 94H0" />
 <path data-region="lower_back" d="M0 94H29Q23 114 29 132H0" />
-<path data-region="buttocks" d="M0 132H29Q31 148 29 166H2L0 164" />
-<path data-region="thigh" d="M2 166H29C29 187 23 204 24 221H5Q2 202 2 166Z" />
-<path data-region="knee" d="M5 221H24L23 239H5Q3 230 5 221Z" />
-<path data-region="calf" d="M5 239H23C29 256 20 279 19 302H8C10 277 0 257 5 239Z" />
-<path data-region="foot" d="M8 302H19Q18 311 22 318H6Q9 312 8 302Z" />
-<path data-region="heel" d="M6 318H22Q25 325 20 325H8Q4 325 6 318Z" fill="#c9cbff" />
 <g transform="translate(27 0) rotate(-7)"><path data-region="upper_arm" d="M-7 67Q-6 51 7 60Q13 65 11 81L9 113H-6Z" />
-<path data-region="forearm" d="M-6 113H9Q13 124 9 138L5 160H-6Q-10 125 -6 113Z" fill="#696aff" />
-<path data-region="hand" d="M-6 160H5Q6 165 15 173Q17 179 8 174L7 179H-7Z" fill="#1014fa" />
-<path data-region="fingers" d="M-7 179H7L7 189Q5 193 4 189L3 182V195Q1 198 0 195L-1 183 -2 197Q-5 200 -5 196L-5 183 -7 193Q-10 195 -9 190Z" fill="#020331" />
+<path data-region="forearm" d="M-6 113H9Q13 124 9 138L5 160H-6Q-10 125 -6 113Z" fill="#c9cbff" />
+<path data-region="hand" d="M-6 160H5Q6 165 15 173Q17 179 8 174L7 179H-7Z" fill="#696aff" />
+<path data-region="fingers" d="M-7 179H7L7 189Q5 193 4 189L3 182V195Q1 198 0 195L-1 183 -2 197Q-5 200 -5 196L-5 183 -7 193Q-10 195 -9 190Z" fill="#696aff" />
 </g><g transform="scale(-1 1)"><path data-region="neck" d="M0 35H9L10 45 16 49H0" />
 <path data-region="upper_back" d="M0 49H16Q43 51 38 66L29 94H0" />
 <path data-region="lower_back" d="M0 94H29Q23 114 29 132H0" />
-<path data-region="buttocks" d="M0 132H29Q31 148 29 166H2L0 164" />
-<path data-region="thigh" d="M2 166H29C29 187 23 204 24 221H5Q2 202 2 166Z" />
-<path data-region="knee" d="M5 221H24L23 239H5Q3 230 5 221Z" />
-<path data-region="calf" d="M5 239H23C29 256 20 279 19 302H8C10 277 0 257 5 239Z" />
-<path data-region="foot" d="M8 302H19Q18 311 22 318H6Q9 312 8 302Z" />
-<path data-region="heel" d="M6 318H22Q25 325 20 325H8Q4 325 6 318Z" fill="#c9cbff" />
 <g transform="translate(27 0) rotate(-7)"><path data-region="upper_arm" d="M-7 67Q-6 51 7 60Q13 65 11 81L9 113H-6Z" />
-<path data-region="forearm" d="M-6 113H9Q13 124 9 138L5 160H-6Q-10 125 -6 113Z" fill="#696aff" />
-<path data-region="hand" d="M-6 160H5Q6 165 15 173Q17 179 8 174L7 179H-7Z" fill="#1014fa" />
-<path data-region="fingers" d="M-7 179H7L7 189Q5 193 4 189L3 182V195Q1 198 0 195L-1 183 -2 197Q-5 200 -5 196L-5 183 -7 193Q-10 195 -9 190Z" fill="#020331" />
+<path data-region="forearm" d="M-6 113H9Q13 124 9 138L5 160H-6Q-10 125 -6 113Z" fill="#c9cbff" />
+<path data-region="hand" d="M-6 160H5Q6 165 15 173Q17 179 8 174L7 179H-7Z" fill="#696aff" />
+<path data-region="fingers" d="M-7 179H7L7 189Q5 193 4 189L3 182V195Q1 198 0 195L-1 183 -2 197Q-5 200 -5 196L-5 183 -7 193Q-10 195 -9 190Z" fill="#696aff" />
 </g></g><path data-region="head" d="M-14 22C-20 -3 20 -3 14 22Q19 20 13 30Q8 43 0 42Q-8 43 -13 30Q-19 20 -14 22Z" />
 </g>
-</svg><text x="759" y="60" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="16" text-anchor="middle">female</text><svg viewBox="0 0 396 330" fill="white" stroke="#969aa3" stroke-width=".55" stroke-linejoin="round" x="561" y="72" width="396" height="330">
+</svg><text x="759" y="60" fill="#191c2d" font-family="DejaVu Sans, sans-serif" font-size="16" text-anchor="middle">female</text><svg viewBox="0 0 396 330" fill="white" stroke="#8391a7" stroke-width=".8" stroke-linejoin="round" x="561" y="72" width="396" height="330">
 <g transform="translate(30 0) scale(1 1)"><path data-region="neck" d="M-11 31L6 37 5 50H-17Z" />
 <path data-region="head" d="M-11 38C-11 28 -25 15 -11 7Q6 -2 15 13L16 23 20 28H16L13 40H6Z" />
 <path data-region="face" d="M15 13L16 23 20 28H16L13 40H8Q-1 14 15 13Z" fill="#696aff" />
@@ -118,39 +132,43 @@
 <path data-region="shin" d="M-4 239H6L1 302H-4Z" />
 <path data-region="foot" d="M-12 302H1Q2 313 21 317V325H-10Z" />
 <path data-region="heel" d="M-12 302L-10 325Q-18 325 -12 302Z" fill="#c9cbff" />
-<path data-region="toes" d="M21 317Q35 322 27 325H21Z" fill="#c9cbff" />
+<path data-region="toes" d="M21 317Q35 322 27 325H21Z" fill="#696aff" />
 <path data-region="upper_arm" d="M-17 72C-21 52 6 51 3 71L-2 112H-16Z" />
-<path data-region="forearm" d="M-16 112H-2Q1 121 1 139L4 160H-6Z" fill="#c9cbff" />
+<path data-region="forearm" d="M-16 112H-2Q1 121 1 139L4 160H-6Z" fill="#696aff" />
 <path data-region="hand" d="M-6 160H4L10 178H-3Z" fill="#1014fa" />
-<path data-region="fingers" d="M-3 178H10L10 188Q8 190 6 184L6 197Q3 202 0 192Z" fill="#090799" />
+<path data-region="fingers" d="M-3 178H10L10 188Q8 190 6 184L6 197Q3 202 0 192Z" fill="#020331" />
 </g>
-<g transform="translate(128 0) scale(1 1)"><path data-region="neck" d="M0 35H9L10 45 16 49H0" />
+<g transform="translate(128 0) scale(1 1)"><g transform="translate(0 132) scale(0.6388888888888888 .705) translate(0 -35)"><g transform="scale(-1 1)">
+<path data-region="L1" d="M0 35H36Q36 48 48 60Q25 69 0 94Z" fill="#c9cbff"><title>L1</title></path>
+<path data-region="L2" d="M0 94Q25 69 48 60Q57 95 39 135Q23 117 4 105L2 97Z" fill="#c9cbff"><title>L2</title></path>
+<path data-region="L3" d="M4 105Q23 117 39 135Q35 160 36 176Q21 185 10 187Q9 148 4 105Z" fill="#c9cbff"><title>L3</title></path>
+<path data-region="L4" d="M10 187Q16 186 23 182C18 220 27 248 20 272L15 289Q9 285 13 273C17 243 3 218 10 187Z" fill="#696aff"><title>L4</title></path>
+<path data-region="L5" d="M23 182Q30 180 36 176Q44 201 35 228Q28 256 31 273L39 298Q41 308 16 309Q9 308 15 289L20 272C27 248 18 220 23 182Z" fill="#696aff"><title>L5</title></path>
+<path data-region="S1" d="M35 228Q35 252 36 273L45 296Q46 303 39 303L39 298L31 273Q28 256 35 228Z" fill="#696aff"><title>S1</title></path>
+</g>
+<g transform="scale(1 1)">
+<path data-region="L1" d="M0 35H36Q36 48 48 60Q25 69 0 94Z" fill="#c9cbff"><title>L1</title></path>
+<path data-region="L2" d="M0 94Q25 69 48 60Q57 95 39 135Q23 117 4 105L2 97Z" fill="#c9cbff"><title>L2</title></path>
+<path data-region="L3" d="M4 105Q23 117 39 135Q35 160 36 176Q21 185 10 187Q9 148 4 105Z" fill="#c9cbff"><title>L3</title></path>
+<path data-region="L4" d="M10 187Q16 186 23 182C18 220 27 248 20 272L15 289Q9 285 13 273C17 243 3 218 10 187Z" fill="#696aff"><title>L4</title></path>
+<path data-region="L5" d="M23 182Q30 180 36 176Q44 201 35 228Q28 256 31 273L39 298Q41 308 16 309Q9 308 15 289L20 272C27 248 18 220 23 182Z" fill="#696aff"><title>L5</title></path>
+<path data-region="S1" d="M35 228Q35 252 36 273L45 296Q46 303 39 303L39 298L31 273Q28 256 35 228Z" fill="#696aff"><title>S1</title></path>
+</g>
+</g><path data-region="neck" d="M0 35H9L10 45 16 49H0" />
 <path data-region="chest" d="M0 49H16Q34 51 29 66L23 94H0" />
 <path data-region="abdomen" d="M0 94H23Q17 114 23 132H0" />
-<path data-region="pelvis" d="M0 132H23Q33 148 31 166H2L0 164" />
-<path data-region="thigh" d="M2 166H31C31 187 23 204 24 221H5Q2 202 2 166Z" />
-<path data-region="knee" d="M5 221H24L23 239H5Q3 230 5 221Z" />
-<path data-region="shin" d="M5 239H23C29 256 20 279 19 302H8C10 277 0 257 5 239Z" />
-<path data-region="foot" d="M8 302H19Q18 311 22 318H6Q9 312 8 302Z" />
-<path data-region="toes" d="M6 318H22Q25 325 20 325H8Q4 325 6 318Z" fill="#c9cbff" />
 <g transform="translate(18 0) rotate(-7)"><path data-region="upper_arm" d="M-7 67Q-6 51 7 60Q13 65 11 81L9 113H-6Z" />
-<path data-region="forearm" d="M-6 113H9Q13 124 9 138L5 160H-6Q-10 125 -6 113Z" fill="#c9cbff" />
+<path data-region="forearm" d="M-6 113H9Q13 124 9 138L5 160H-6Q-10 125 -6 113Z" fill="#696aff" />
 <path data-region="hand" d="M-6 160H5Q6 165 15 173Q17 179 8 174L7 179H-7Z" fill="#1014fa" />
-<path data-region="fingers" d="M-7 179H7L7 189Q5 193 4 189L3 182V195Q1 198 0 195L-1 183 -2 197Q-5 200 -5 196L-5 183 -7 193Q-10 195 -9 190Z" fill="#090799" />
+<path data-region="fingers" d="M-7 179H7L7 189Q5 193 4 189L3 182V195Q1 198 0 195L-1 183 -2 197Q-5 200 -5 196L-5 183 -7 193Q-10 195 -9 190Z" fill="#020331" />
 </g><g transform="scale(-1 1)"><path data-region="neck" d="M0 35H9L10 45 16 49H0" />
 <path data-region="chest" d="M0 49H16Q34 51 29 66L23 94H0" />
 <path data-region="abdomen" d="M0 94H23Q17 114 23 132H0" />
-<path data-region="pelvis" d="M0 132H23Q33 148 31 166H2L0 164" />
-<path data-region="thigh" d="M2 166H31C31 187 23 204 24 221H5Q2 202 2 166Z" />
-<path data-region="knee" d="M5 221H24L23 239H5Q3 230 5 221Z" />
-<path data-region="shin" d="M5 239H23C29 256 20 279 19 302H8C10 277 0 257 5 239Z" />
-<path data-region="foot" d="M8 302H19Q18 311 22 318H6Q9 312 8 302Z" />
-<path data-region="toes" d="M6 318H22Q25 325 20 325H8Q4 325 6 318Z" fill="#c9cbff" />
 <g transform="translate(18 0) rotate(-7)"><path data-region="upper_arm" d="M-7 67Q-6 51 7 60Q13 65 11 81L9 113H-6Z" />
-<path data-region="forearm" d="M-6 113H9Q13 124 9 138L5 160H-6Q-10 125 -6 113Z" fill="#c9cbff" />
+<path data-region="forearm" d="M-6 113H9Q13 124 9 138L5 160H-6Q-10 125 -6 113Z" fill="#696aff" />
 <path data-region="hand" d="M-6 160H5Q6 165 15 173Q17 179 8 174L7 179H-7Z" fill="#1014fa" />
-<path data-region="fingers" d="M-7 179H7L7 189Q5 193 4 189L3 182V195Q1 198 0 195L-1 183 -2 197Q-5 200 -5 196L-5 183 -7 193Q-10 195 -9 190Z" fill="#090799" />
-</g></g><path data-region="head" d="M-14 22C-20 -3 20 -3 14 22Q19 20 13 30Q8 43 0 42Q-8 43 -13 30Q-19 20 -14 22Z" />
+<path data-region="fingers" d="M-7 179H7L7 189Q5 193 4 189L3 182V195Q1 198 0 195L-1 183 -2 197Q-5 200 -5 196L-5 183 -7 193Q-10 195 -9 190Z" fill="#020331" />
+</g></g><path data-region="head" d="M-14 22C-20 -3 20 -3 14 22Q19 20 13 30Q8 43 0 42Q-8 43 -13 30Q-19 20 -14 22Z" fill="#c9cbff" />
 <path data-region="face" d="M-11 17Q0 11 11 17Q12 38 0 40Q-12 38 -11 17Z" fill="#696aff" />
 <path data-region="lips" d="M-5 32Q0 29 5 32Q0 37 -5 32Z" fill="#1014fa" />
 </g>
@@ -170,38 +188,48 @@
 <path data-region="shin" d="M-4 239H6L1 302H-4Z" />
 <path data-region="foot" d="M-12 302H1Q2 313 21 317V325H-10Z" />
 <path data-region="heel" d="M-12 302L-10 325Q-18 325 -12 302Z" fill="#c9cbff" />
-<path data-region="toes" d="M21 317Q35 322 27 325H21Z" fill="#c9cbff" />
+<path data-region="toes" d="M21 317Q35 322 27 325H21Z" fill="#696aff" />
 <path data-region="upper_arm" d="M-17 72C-21 52 6 51 3 71L-2 112H-16Z" />
-<path data-region="forearm" d="M-16 112H-2Q1 121 1 139L4 160H-6Z" fill="#c9cbff" />
+<path data-region="forearm" d="M-16 112H-2Q1 121 1 139L4 160H-6Z" fill="#696aff" />
 <path data-region="hand" d="M-6 160H4L10 178H-3Z" fill="#1014fa" />
-<path data-region="fingers" d="M-3 178H10L10 188Q8 190 6 184L6 197Q3 202 0 192Z" fill="#090799" />
+<path data-region="fingers" d="M-3 178H10L10 188Q8 190 6 184L6 197Q3 202 0 192Z" fill="#020331" />
 </g>
-<g transform="translate(327 0) scale(1 1)"><path data-region="neck" d="M0 35H9L10 45 16 49H0" />
+<g transform="translate(327 0) scale(1 1)"><g transform="translate(0 132) scale(0.6388888888888888 .705) translate(0 -35)"><g transform="scale(-1 1)">
+<path data-region="L1" d="M0 35H36Q36 48 48 60Q24 48 0 48Z" fill="#c9cbff"><title>L1</title></path>
+<path data-region="L2" d="M0 48Q24 48 48 60Q56 92 39 143C26 132 65 58 0 58Z" fill="#c9cbff"><title>L2</title></path>
+<path data-region="S1" d="M0 58C65 58 26 132 39 143L36 176Q20 219 26 278L32 293Q36 305 19 305L18 285Q20 211 10 187L8 149Q16 130 10 110C43 110 46 68 0 68Z" fill="#696aff"><title>S1</title></path>
+<path data-region="S2" d="M0 68C46 68 43 110 10 110L4 105L4 103C28 102 26 77 0 77Z" fill="#c9cbff"><title>S2</title></path>
+<path data-region="S3" d="M0 77C26 77 28 102 4 103L2 97L0 95Q15 89 0 84Z"><title>S3</title></path>
+<path data-region="S4/5" d="M0 84Q15 89 0 95Z"><title>S4/5</title></path>
+<path data-region="L3" d="M4 105L10 110Q16 130 8 149Z" fill="#c9cbff"><title>L3</title></path>
+<path data-region="L4" d="M10 187Q20 211 18 285L19 305Q8 305 13 282C17 249 3 218 10 187Z" fill="#696aff"><title>L4</title></path>
+<path data-region="L5" d="M36 176Q44 201 35 228Q30 255 35 278L32 293L26 278Q20 219 36 176Z" fill="#696aff"><title>L5</title></path>
+</g>
+<g transform="scale(1 1)">
+<path data-region="L1" d="M0 35H36Q36 48 48 60Q24 48 0 48Z" fill="#c9cbff"><title>L1</title></path>
+<path data-region="L2" d="M0 48Q24 48 48 60Q56 92 39 143C26 132 65 58 0 58Z" fill="#c9cbff"><title>L2</title></path>
+<path data-region="S1" d="M0 58C65 58 26 132 39 143L36 176Q20 219 26 278L32 293Q36 305 19 305L18 285Q20 211 10 187L8 149Q16 130 10 110C43 110 46 68 0 68Z" fill="#696aff"><title>S1</title></path>
+<path data-region="S2" d="M0 68C46 68 43 110 10 110L4 105L4 103C28 102 26 77 0 77Z" fill="#c9cbff"><title>S2</title></path>
+<path data-region="S3" d="M0 77C26 77 28 102 4 103L2 97L0 95Q15 89 0 84Z"><title>S3</title></path>
+<path data-region="S4/5" d="M0 84Q15 89 0 95Z"><title>S4/5</title></path>
+<path data-region="L3" d="M4 105L10 110Q16 130 8 149Z" fill="#c9cbff"><title>L3</title></path>
+<path data-region="L4" d="M10 187Q20 211 18 285L19 305Q8 305 13 282C17 249 3 218 10 187Z" fill="#696aff"><title>L4</title></path>
+<path data-region="L5" d="M36 176Q44 201 35 228Q30 255 35 278L32 293L26 278Q20 219 36 176Z" fill="#696aff"><title>L5</title></path>
+</g>
+</g><path data-region="neck" d="M0 35H9L10 45 16 49H0" />
 <path data-region="upper_back" d="M0 49H16Q34 51 29 66L23 94H0" />
 <path data-region="lower_back" d="M0 94H23Q17 114 23 132H0" />
-<path data-region="buttocks" d="M0 132H23Q33 148 31 166H2L0 164" />
-<path data-region="thigh" d="M2 166H31C31 187 23 204 24 221H5Q2 202 2 166Z" />
-<path data-region="knee" d="M5 221H24L23 239H5Q3 230 5 221Z" />
-<path data-region="calf" d="M5 239H23C29 256 20 279 19 302H8C10 277 0 257 5 239Z" />
-<path data-region="foot" d="M8 302H19Q18 311 22 318H6Q9 312 8 302Z" />
-<path data-region="heel" d="M6 318H22Q25 325 20 325H8Q4 325 6 318Z" fill="#c9cbff" />
 <g transform="translate(18 0) rotate(-7)"><path data-region="upper_arm" d="M-7 67Q-6 51 7 60Q13 65 11 81L9 113H-6Z" />
 <path data-region="forearm" d="M-6 113H9Q13 124 9 138L5 160H-6Q-10 125 -6 113Z" fill="#c9cbff" />
-<path data-region="hand" d="M-6 160H5Q6 165 15 173Q17 179 8 174L7 179H-7Z" fill="#1014fa" />
-<path data-region="fingers" d="M-7 179H7L7 189Q5 193 4 189L3 182V195Q1 198 0 195L-1 183 -2 197Q-5 200 -5 196L-5 183 -7 193Q-10 195 -9 190Z" fill="#090799" />
+<path data-region="hand" d="M-6 160H5Q6 165 15 173Q17 179 8 174L7 179H-7Z" fill="#696aff" />
+<path data-region="fingers" d="M-7 179H7L7 189Q5 193 4 189L3 182V195Q1 198 0 195L-1 183 -2 197Q-5 200 -5 196L-5 183 -7 193Q-10 195 -9 190Z" fill="#696aff" />
 </g><g transform="scale(-1 1)"><path data-region="neck" d="M0 35H9L10 45 16 49H0" />
 <path data-region="upper_back" d="M0 49H16Q34 51 29 66L23 94H0" />
 <path data-region="lower_back" d="M0 94H23Q17 114 23 132H0" />
-<path data-region="buttocks" d="M0 132H23Q33 148 31 166H2L0 164" />
-<path data-region="thigh" d="M2 166H31C31 187 23 204 24 221H5Q2 202 2 166Z" />
-<path data-region="knee" d="M5 221H24L23 239H5Q3 230 5 221Z" />
-<path data-region="calf" d="M5 239H23C29 256 20 279 19 302H8C10 277 0 257 5 239Z" />
-<path data-region="foot" d="M8 302H19Q18 311 22 318H6Q9 312 8 302Z" />
-<path data-region="heel" d="M6 318H22Q25 325 20 325H8Q4 325 6 318Z" fill="#c9cbff" />
 <g transform="translate(18 0) rotate(-7)"><path data-region="upper_arm" d="M-7 67Q-6 51 7 60Q13 65 11 81L9 113H-6Z" />
 <path data-region="forearm" d="M-6 113H9Q13 124 9 138L5 160H-6Q-10 125 -6 113Z" fill="#c9cbff" />
-<path data-region="hand" d="M-6 160H5Q6 165 15 173Q17 179 8 174L7 179H-7Z" fill="#1014fa" />
-<path data-region="fingers" d="M-7 179H7L7 189Q5 193 4 189L3 182V195Q1 198 0 195L-1 183 -2 197Q-5 200 -5 196L-5 183 -7 193Q-10 195 -9 190Z" fill="#090799" />
+<path data-region="hand" d="M-6 160H5Q6 165 15 173Q17 179 8 174L7 179H-7Z" fill="#696aff" />
+<path data-region="fingers" d="M-7 179H7L7 189Q5 193 4 189L3 182V195Q1 198 0 195L-1 183 -2 197Q-5 200 -5 196L-5 183 -7 193Q-10 195 -9 190Z" fill="#696aff" />
 </g></g><path data-region="head" d="M-14 22C-20 -3 20 -3 14 22Q19 20 13 30Q8 43 0 42Q-8 43 -13 30Q-19 20 -14 22Z" />
 </g>
-</svg></svg>
+</svg><text x="478.5" y="426" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="16">Kumar et al. (2023)   /   Two-point discrimination in cm   ·   Average of right and left medians</text><text x="94" y="454" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">Region</text><text x="94" y="476" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">Male</text><text x="94" y="498" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">Female</text><text x="221" y="454" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">L1</text><text x="221" y="476" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">4</text><text x="221" y="498" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">1.85</text><text x="328" y="454" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">L2</text><text x="328" y="476" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">3.65</text><text x="328" y="498" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">2.275</text><text x="435" y="454" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">L3</text><text x="435" y="476" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">2.8</text><text x="435" y="498" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">1.925</text><text x="542" y="454" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">L4</text><text x="542" y="476" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">2.9</text><text x="542" y="498" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">1.185</text><text x="649" y="454" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">L5</text><text x="649" y="476" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">2.6</text><text x="649" y="498" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">1.25</text><text x="756" y="454" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">S1</text><text x="756" y="476" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">2.8</text><text x="756" y="498" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">0.975</text><text x="863" y="454" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">S2</text><text x="863" y="476" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">3.5</text><text x="863" y="498" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">1.6</text><text x="478.5" y="536" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">Zeagler   ·   Approximate passive-touch bands on the head, arms and profile feet.</text><text x="478.5" y="559" fill="#253453" text-anchor="middle" font-family="DejaVu Sans" font-size="13">Kumar et al., Table 3   ·   Site values converted to inches and extended across schematic front and back territories.</text></svg>
