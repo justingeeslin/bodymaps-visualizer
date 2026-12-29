@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 396 330" fill="white" stroke="#8391a7" stroke-width="0.9">
+<g transform="translate(59 0)"><path d="M0 37H39 C39 52 43 57 43 89
+    C43 123 35 146 36 175 Q36 184 35 191
+    C44 222 31 234 30 274 Q40 290 34 295 H13 Q8 293 13 274
+    C14 240 1 230 9 192 Q7 182 8 176 C10 153 1 133 2 93 L0 89"/>
+    <path fill="none" d="M12 179Q22 186 32 179"/><path data-region="L1" d="M3 82 Q18 66 40 61 L42 72 Q20 77 6 94Z"/>
+        <ellipse data-region="L2" cx="24" cy="108" rx="13" ry="16"/>
+        <path data-region="L3" d="M10 141 Q25 142 19 170 L11 172Z"/><g transform="scale(-1 1)"><path d="M0 37H39 C39 52 43 57 43 89
+    C43 123 35 146 36 175 Q36 184 35 191
+    C44 222 31 234 30 274 Q40 290 34 295 H13 Q8 293 13 274
+    C14 240 1 230 9 192 Q7 182 8 176 C10 153 1 133 2 93 L0 89"/>
+    <path fill="none" d="M12 179Q22 186 32 179"/><path data-region="L1" d="M3 82 Q18 66 40 61 L42 72 Q20 77 6 94Z"/>
+        <ellipse data-region="L2" cx="24" cy="108" rx="13" ry="16"/>
+        <path data-region="L3" d="M10 141 Q25 142 19 170 L11 172Z"/></g></g><text x="59" y="22" text-anchor="middle" stroke="none" fill="#253453" font-family="DejaVu Sans" font-size="12">Anterior</text>
+<g transform="translate(196 0)"><path d="M0 37H39 C39 52 43 57 43 89
+    C43 123 35 146 36 175 Q36 184 35 191
+    C44 222 31 234 30 274 Q40 290 34 295 H13 Q8 293 13 274
+    C14 240 1 230 9 192 Q7 182 8 176 C10 153 1 133 2 93 L0 89"/>
+    <path fill="none" d="M12 179Q22 186 32 179"/><path fill="none" d="M0 62V89Q19 103 40 91"/>
+        <ellipse data-region="S2" cx="22" cy="207" rx="10" ry="15"/><g transform="scale(-1 1)"><path d="M0 37H39 C39 52 43 57 43 89
+    C43 123 35 146 36 175 Q36 184 35 191
+    C44 222 31 234 30 274 Q40 290 34 295 H13 Q8 293 13 274
+    C14 240 1 230 9 192 Q7 182 8 176 C10 153 1 133 2 93 L0 89"/>
+    <path fill="none" d="M12 179Q22 186 32 179"/><path fill="none" d="M0 62V89Q19 103 40 91"/>
+        <ellipse data-region="S2" cx="22" cy="207" rx="10" ry="15"/></g></g><text x="196" y="22" text-anchor="middle" stroke="none" fill="#253453" font-family="DejaVu Sans" font-size="12">Posterior</text>
+<text x="329" y="22" text-anchor="middle" stroke="none" fill="#253453" font-family="DejaVu Sans" font-size="12">Dorsal</text>
+<g transform="translate(329 32) scale(1 1)">
+    <ellipse cx="-24" cy="10" rx="9" ry="11"/><ellipse cx="-7" cy="9" rx="6" ry="8"/><ellipse cx="6" cy="12" rx="5" ry="7"/><ellipse cx="17" cy="17" rx="5" ry="7"/><ellipse cx="27" cy="24" rx="4" ry="6"/>
+    <path d="M-32 28Q-28 19 -9 20Q27 19 32 39C35 54 23 77 22 105
+    C21 139 -21 138 -19 105C-11 74 -40 53 -32 28Z"/>
+    <ellipse data-region="L4" cx="-15" cy="38" rx="6" ry="13"/>
+             <path data-region="L5" d="M10 29Q20 30 24 36L18 58H8Z"/></g>
+<text x="329" y="184" text-anchor="middle" stroke="none" fill="#253453" font-family="DejaVu Sans" font-size="12">Plantar</text>
+<g transform="translate(329 194) scale(-1 1)">
+    <ellipse cx="-24" cy="10" rx="9" ry="11"/><ellipse cx="-7" cy="9" rx="6" ry="8"/><ellipse cx="6" cy="12" rx="5" ry="7"/><ellipse cx="17" cy="17" rx="5" ry="7"/><ellipse cx="27" cy="24" rx="4" ry="6"/>
+    <path d="M-32 28Q-28 19 -9 20Q27 19 32 39C35 54 23 77 22 105
+    C21 139 -21 138 -19 105C-11 74 -40 53 -32 28Z"/>
+    <ellipse data-region="S1" cx="24" cy="43" rx="7" ry="11"/></g>
+<path d="M117 72H92"/>
+<text x="127" y="76" text-anchor="middle" stroke="none" fill="#253453" font-family="DejaVu Sans" font-size="12">L1</text>
+<path d="M117 108H98"/>
+<text x="127" y="112" text-anchor="middle" stroke="none" fill="#253453" font-family="DejaVu Sans" font-size="12">L2</text>
+<path d="M117 156H80"/>
+<text x="127" y="160" text-anchor="middle" stroke="none" fill="#253453" font-family="DejaVu Sans" font-size="12">L3</text>
+<path d="M252 207H230"/>
+<text x="262" y="211" text-anchor="middle" stroke="none" fill="#253453" font-family="DejaVu Sans" font-size="12">S2</text>
+<path d="M284 70H307"/>
+<text x="274" y="74" text-anchor="middle" stroke="none" fill="#253453" font-family="DejaVu Sans" font-size="12">L4</text>
+<path d="M369 76H352"/>
+<text x="379" y="80" text-anchor="middle" stroke="none" fill="#253453" font-family="DejaVu Sans" font-size="12">L5</text>
+<path d="M278 237H297"/>
+<text x="268" y="241" text-anchor="middle" stroke="none" fill="#253453" font-family="DejaVu Sans" font-size="12">S1</text>
+</svg>

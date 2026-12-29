@@ -8,7 +8,8 @@ import pandas as pd
 
 ET.register_namespace("", "http://www.w3.org/2000/svg")
 TEMPLATES = {key: Path(__file__).parent / "templates" / f"{key}.svg"
-             for key in ("male", "female")}
+             for key in ("male", "female", "male_sites", "female_sites")}
+SITES = ("L1", "L2", "L3", "L4", "L5", "S1", "S2")
 BLUES = ("#020331", "#090799", "#1014fa", "#696aff", "#c9cbff", "#f4f4ff")
 
 
@@ -84,8 +85,14 @@ def render(df: pd.DataFrame, *, templates=None, thresholds=None, colors=BLUES,
         label(x+39, y+20, name, anchor="start")
         y += 29
 
+    mapping = templates
+    if mapping is None:
+        use_sites = data.region.isin(SITES).any()
+        if use_sites and not data.region.isin(SITES).all():
+            raise ValueError("Render experiment sites and whole-body regions separately")
+        suffix = "_sites" if use_sites else ""
+        mapping = {key: key + suffix for key in ("male", "female")}
     for i, (gender, rows) in enumerate(panels):
-        mapping = TEMPLATES if templates is None else templates
         if gender not in mapping:
             raise ValueError(f"Provide a template for {gender!r}")
         root, shapes = _load(mapping[gender])

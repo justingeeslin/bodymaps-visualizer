@@ -41,3 +41,29 @@ class Maps(unittest.TestCase):
                 render(df)
         with self.assertRaises(ValueError):
             render(frame(row), thresholds=[2,1], colors=["red"]*3)
+
+
+class SamplingSites(unittest.TestCase):
+    def test_sites(self):
+        codes = ["L1", "L2", "L3", "L4", "L5", "S1", "S2"]
+        colors = ["red", "orange", "yellow", "green", "blue", "indigo", "violet"]
+        genders = ("male", "female")
+        data = frame(*[(g, code, (i + j) % 7) for j, g in enumerate(genders)
+                       for i, code in enumerate(codes)])
+        doc = ET.fromstring(render(data, thresholds=range(1, 7), colors=colors))
+        panels = doc.findall("{*}svg")
+        self.assertEqual(len(panels), 2)
+        for j, panel in enumerate(panels):
+            self.assertEqual(regions(genders[j] + "_sites"), codes)
+            for i, code in enumerate(codes):
+                shapes = panel.findall(f".//*[@data-region='{code}']")
+                self.assertEqual(len(shapes), 1 if code in ("L4", "L5", "S1") else 2)
+                self.assertEqual({s.get("fill") for s in shapes}, {colors[(i+j) % 7]})
+
+    def test_partial_and_mixed(self):
+        doc = ET.fromstring(render(frame(("female", "S2", 1))))
+        panel = doc.find("{*}svg")
+        self.assertEqual(panel.get("fill"), "white")
+        self.assertIsNone(panel.find(".//*[@data-region='L2']").get("fill"))
+        with self.assertRaisesRegex(ValueError, "separately"):
+            render(frame(("male", "L1", 1), ("male", "thigh", 3)))

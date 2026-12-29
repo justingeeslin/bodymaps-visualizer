@@ -58,3 +58,30 @@ scripts. Unspecified shapes retain their original styling. Keep IDs unique
 across templates. A single outline needs subdivision before individual
 regions can be colored. Run `python draw.py` to regenerate bundled templates
 and `python -m unittest discover -s tests` to test.
+
+## Lower limb experiment
+
+![Illustrative sampling sites](examples/sites.svg)
+
+Use the same `gender`, `region`, and `value` columns as above. Any subset
+of these case-sensitive codes automatically selects the lower limb drawings.
+See [the runnable example](examples/sites.py) for synthetic scores.
+
+| Code | Experiment site |
+|---|---|
+| L1 | Proximal thigh near the hip girdle and groin |
+| L2 | Proximal anterior thigh |
+| L3 | Distal medial thigh |
+| L4 | Dorsal interspace between metatarsals 1 and 2 |
+| L5 | Dorsal interspaces spanning metatarsals 3 through 5 |
+| S1 | Plantar surface over the fifth metatarsal |
+| S2 | Proximal mid-posterior leg, interpreted here as upper central calf |
+
+These marks approximate sampling locations. Their outlines do not define
+dermatome boundaries. Confirm S2 with the experimenter before interpreting
+measurements. Each value represents a site without laterality. The diagrams
+repeat leg sites on both sides and show a representative right foot from
+above and below. Render whole-body regions in a separate call.
+
+Use `regions("female_sites")` or `regions("male_sites")` to list codes.
+To adjust the placements, edit `draw_sites.py` and run it from the project root.
